@@ -1,0 +1,14 @@
+# Build AI Agents on Azure
+
+Step-by-step guides that go with my YouTube videos on building AI agents with Microsoft Foundry and Azure. Each guide repeats the build from the video, with the exact settings I used and the gotchas I hit along the way.
+
+| # | Guide | What you build | Video |
+|---|---|---|---|
+| 08 | [Browser Automation in Foundry Agent Service](08-browser-automation/) | An agent with its own cloud browser, a sign-in guardrail, and session recordings you can replay | [Watch](https://www.youtube.com/@) |
+| 07 | [Azure AI Gateway](07-azure-ai-gateway/) | One gateway in front of your Foundry models, with aliases, per-app keys and four policies | [Watch](https://www.youtube.com/@) |
+
+New guides are added as new videos come out. Questions or corrections? Open an issue.
+
+---
+
+Dileepa Rajapaksa, Microsoft MVP for Microsoft Foundry. Follow for more on building agents with Azure.
