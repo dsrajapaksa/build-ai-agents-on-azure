@@ -1,6 +1,6 @@
 # Meeting Prep Agent with the Microsoft Copilot Harness: Setup Guide
 
-Most agents answer with a wall of text. With the Microsoft Copilot harness, a prompt agent in Microsoft Foundry can run a loop of steps, use tools, write files, and hand you a finished document. This guide repeats the build from my video: a meeting prep agent that takes a company name, researches it on the web, follows a reusable skill, and returns a Word brief.
+Most agents answer with a wall of text. With the Microsoft Copilot harness, a prompt agent in Microsoft Foundry can run a loop of steps, use tools, write files, and hand you a finished document. This guide repeats the build from [my video](https://www.youtube.com/watch?v=wHdV3kq9om4): a meeting prep agent that takes a company name, researches it on the web, follows a reusable skill, and returns a Word brief.
 
 > **Public preview.** The Copilot harness has no service-level agreement yet. Use it to learn and test, not for production.
 
